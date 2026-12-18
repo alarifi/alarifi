@@ -1,34 +1,59 @@
 <div align="center">
 
+<img src="https://raw.githubusercontent.com/InsightSoftwareHub/.github/main/assets/insight-logo.png" width="110" alt="INSIGHT Software Logo" />
+
 # Hamoud Al-Arifi
 
-### Business Development & Market Research Consultant · Founder of Insight Software
+### Business Development & Market Research Consultant · Founder of INSIGHT Software
 
 **Research-driven thinking · Practical software · Real-world solutions**
 
-[![Explore Insight Software](https://img.shields.io/badge/Explore-Insight%20Software-087F87?style=for-the-badge)](https://software.insight-ye.com/software)
-[![GitHub Projects](https://img.shields.io/badge/Explore-GitHub%20Projects-243B53?style=for-the-badge&logo=github)](https://github.com/alarifi?tab=repositories)
+[![INSIGHT Software Hub](https://img.shields.io/badge/Website-software.insight--ye.com-087F87?style=for-the-badge)](https://software.insight-ye.com/)
+[![Android Ecosystem](https://img.shields.io/badge/Android-Apps%20Catalog-3DDC84?style=for-the-badge&logo=android&logoColor=white)](https://software.insight-ye.com/android)
+[![INSIGHT Org](https://img.shields.io/badge/GitHub-InsightSoftwareHub-243B53?style=for-the-badge&logo=github)](https://github.com/InsightSoftwareHub)
+[![Arabic Portal](https://img.shields.io/badge/العربية-بوابة%20البرامج-0C2F29?style=for-the-badge)](https://software.insight-ye.com/ar)
 
 </div>
 
+---
+
 ## About Me
 
-I bring **25+ years of experience** in business development, market research, evaluation, and strategic advisory work. I also lead **Insight Software**, a growing collection of practical Windows utilities and productivity tools.
+I bring **25+ years of experience** in business development, market research, evaluation, and strategic advisory work. I also lead **INSIGHT Software** (the software division of [INSIGHT Research & Consulting](https://www.insight-ye.com/)), building lightweight, local-first **Windows utilities** and **Android applications** designed for speed, privacy, and perpetual usability.
 
-My approach connects real-world problem discovery with thoughtful product design, implementation, and testing.
+---
 
-## Featured Insight Software
+## Windows Software Ecosystem
 
-| Product | What it helps you do | Source |
-|:--|:--|:--|
-| **Insight AutoPower** | Schedule Windows power operations and automation | [View project](https://github.com/alarifi/InsightAutoPower) |
-| **Insight Similar Folder Finder** | Find and manage similar or duplicate files and folders | [View project](https://github.com/alarifi/insight-similar-folder-finder) |
-| **Insight Player** | Play media and work with multimedia tools | [View project](https://github.com/alarifi/Insight-Player) |
-| **Insight Cleaner** | Use Windows cleanup and maintenance utilities | [View project](https://github.com/alarifi/insight-cleanner) |
-| **Insight SpeedFlow** | Explore performance and system utilities | [View project](https://github.com/alarifi/insight-speedflow) |
-| **Insight Sync** | Work with file synchronization tools | [View project](https://github.com/alarifi/insight-sync) |
+| Icon | Product | Version | What it helps you do | Links |
+| :---: | :--- | :---: | :--- | :--- |
+| <img src="https://raw.githubusercontent.com/InsightSoftwareHub/.github/main/assets/icons/insight-secure-vault.png" width="26" /> | **Insight Secure Vault** | `v1.2.5` | AES-256 file encryption, folder locking & privacy vault | [Product Page](https://software.insight-ye.com/software/insight-secure-vault) · [Repo](https://github.com/alarifi/insight-secure-vault) |
+| <img src="https://raw.githubusercontent.com/InsightSoftwareHub/.github/main/assets/icons/insight-sync.png" width="26" /> | **INSIGHT SYNC Pro** | `v2.1.7` | High-speed folder synchronization & backup mirroring | [Product Page](https://software.insight-ye.com/software/insight-sync) · [Repo](https://github.com/alarifi/insight-sync) |
+| <img src="https://raw.githubusercontent.com/InsightSoftwareHub/.github/main/assets/icons/insight-autopower.png" width="26" /> | **Insight AutoPower** | `v1.0.0` | Scheduled Windows power actions & automation | [Product Page](https://software.insight-ye.com/software/insight-autopower) · [Repo](https://github.com/alarifi/InsightAutoPower) |
+| <img src="https://raw.githubusercontent.com/InsightSoftwareHub/.github/main/assets/icons/insight-similar-folder-finder.png" width="26" /> | **Insight Similar Folder Finder** | `v1.6.0` | Detect and clean duplicate or similar folders | [Product Page](https://software.insight-ye.com/software/insight-similar-folder-finder) · [Repo](https://github.com/alarifi/insight-similar-folder-finder) |
+| <img src="https://raw.githubusercontent.com/InsightSoftwareHub/.github/main/assets/icons/insight-player.png" width="26" /> | **Insight Player PRO** | `v2.0` | Desktop multimedia player & playback studio | [Product Page](https://software.insight-ye.com/software/insight-player) · [Repo](https://github.com/alarifi/Insight-Player) |
+| <img src="https://raw.githubusercontent.com/InsightSoftwareHub/.github/main/assets/icons/insight-cleaner.png" width="26" /> | **Insight Cleaner** | `v1.0.0` | Windows disk cleanup & maintenance utility | [Product Page](https://software.insight-ye.com/software/insight-cleaner) · [Repo](https://github.com/alarifi/insight-cleanner) |
+| <img src="https://raw.githubusercontent.com/InsightSoftwareHub/.github/main/assets/icons/insight-speedflow.png" width="26" /> | **Insight SpeedFlow** | `v1.12` | Live network speed & system performance monitor | [Product Page](https://software.insight-ye.com/software/insight-speedflow) · [Repo](https://github.com/alarifi/insight-speedflow) |
+| <img src="https://raw.githubusercontent.com/InsightSoftwareHub/.github/main/assets/icons/insight-data-recovery.png" width="26" /> | **Insight Data Recovery** | `v2.0.0` | Local file recovery & deep scan utility | [Product Page](https://software.insight-ye.com/software/insight-data-recovery) · [Repo](https://github.com/alarifi/insight-data-recovery) |
+| <img src="https://raw.githubusercontent.com/InsightSoftwareHub/.github/main/assets/icons/insight-screen-recorder.png" width="26" /> | **Insight Screen Recorder** | `v1.6.4` | Screen capture & lightweight recording tool | [Product Page](https://software.insight-ye.com/software/insight-screen-recorder) · [Repo](https://github.com/alarifi/Insight-Screen-Recorder) |
+| <img src="https://raw.githubusercontent.com/InsightSoftwareHub/.github/main/assets/icons/insight-hotkey.png" width="26" /> | **Insight Hot Key** | `v1.0.0` | Custom Windows keyboard shortcuts & quick actions | [Product Page](https://software.insight-ye.com/software/insight-hotkey) · [Repo](https://github.com/alarifi/Insight-Hot-Key) |
+| <img src="https://raw.githubusercontent.com/InsightSoftwareHub/.github/main/assets/icons/insight-folder-icon.png" width="26" /> | **Insight Folder Icon** | `v1.13` | Custom folder icons & visual workspace organizer | [Product Page](https://software.insight-ye.com/software/insight-folder-icon) · [Repo](https://github.com/alarifi/Insight-Folder-Icon) |
+| <img src="https://raw.githubusercontent.com/InsightSoftwareHub/.github/main/assets/icons/insight-audio-studio.png" width="26" /> | **Insight Audio Studio** | `v1.0.0` | Audio editing & voice processing suite | [Product Page](https://software.insight-ye.com/software/insight-audio-studio) · [Repo](https://github.com/alarifi/Insight-Audio-Studio) |
 
-> **Full software catalog:** [software.insight-ye.com/software](https://software.insight-ye.com/software)
+---
+
+## Android Applications Ecosystem
+
+| Icon | Application | Version | Description | Links |
+| :---: | :--- | :---: | :--- | :--- |
+| <img src="https://raw.githubusercontent.com/InsightSoftwareHub/.github/main/assets/icons/insight-speedflow-android.png" width="26" /> | **Insight SpeedFlow** | `v1.0` | Live download/upload speed monitor, ping & per-app data usage | [App Page](https://software.insight-ye.com/android/insight-speedflow-android) · [APK](https://github.com/InsightSoftwareHub/insight-android-releases/releases/tag/insight-speedflow-v1.0) |
+| <img src="https://raw.githubusercontent.com/InsightSoftwareHub/.github/main/assets/icons/insight-duplicate-android.png" width="26" /> | **Insight AI Cleaner** | `v1.0.1` | Photo, video & audio compression, duplicate finder & safe trash | [App Page](https://software.insight-ye.com/android/insight-ai-cleaner) · [APK](https://github.com/InsightSoftwareHub/insight-android-releases/releases/tag/insight-ai-cleaner-v1.0.1) |
+| <img src="https://raw.githubusercontent.com/InsightSoftwareHub/.github/main/assets/icons/insight-player-android.png" width="26" /> | **Insight Player (Android)** | `v1.2.0` | Local video & audio player with 300% volume boost, DSP limiter & 8D surround | [App Page](https://software.insight-ye.com/android/insight-player-android) · [APK](https://github.com/InsightSoftwareHub/insight-android-releases/releases/tag/insight-player-v1.2.0) |
+| <img src="https://raw.githubusercontent.com/InsightSoftwareHub/.github/main/assets/icons/mushaf-al-tebyan.png" width="26" /> | **Mushaf Al-Tebyan** | `v1.0.0` | Complete 604-page offline Holy Quran reader for Android | [App Page](https://software.insight-ye.com/android/mushaf-al-tebyan) · [APK](https://github.com/InsightSoftwareHub/insight-android-releases/releases/tag/mushaf-al-tebyan-v1.0.0) |
+| <img src="https://raw.githubusercontent.com/InsightSoftwareHub/.github/main/assets/icons/insight-downloader.svg" width="26" /> | **Insight Downloader** | `v1.0.0` | Android download manager, built-in browser & AES-256 private vault | [App Page](https://software.insight-ye.com/android/insight-downloader) · [APK](https://github.com/InsightSoftwareHub/insight-android-releases/releases/tag/insight-downloader-v1.0.0) |
+| <img src="https://raw.githubusercontent.com/InsightSoftwareHub/.github/main/assets/icons/awos-chess.svg" width="26" /> | **Awos Chess** | `v1.0.0` | Offline local chess board powered by chess.js for Android | [App Page](https://software.insight-ye.com/android/awos-chess) · [APK](https://github.com/InsightSoftwareHub/insight-android-releases/releases/tag/awos-chess-v1.0.0) |
+
+> **Browse complete catalogs:** [Windows Software](https://software.insight-ye.com/software) · [Android Apps](https://software.insight-ye.com/android) · [Official Organization](https://github.com/InsightSoftwareHub)
 
 ## Areas of Expertise
 
@@ -56,3 +81,4 @@ Alongside Insight Software, my professional work includes market research, evalu
 <div align="center"><sub>Practical tools, guided by research and improved through testing.</sub></div>
 
 - **Support:** [info@insight-ye.com](mailto:info@insight-ye.com)
+
