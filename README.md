@@ -27,6 +27,7 @@ I bring **25+ years of experience** in business development, market research, ev
 
 | Icon | Product | Version | What it helps you do | Links |
 | :---: | :--- | :---: | :--- | :--- |
+| <img src="assets/insight-empty-folder-cleaner.png" width="26" /> | **INSIGHT Empty Folder Cleaner** | `v1.0.0` | Ultra-fast NTFS USN empty folder scanner & safe cleaner with Undo logs | [Product Page](https://software.insight-ye.com/software/insight-empty-folder-cleaner) · [Repo](https://github.com/alarifi/Insight-Empty-Folder-Cleaner) |
 | <img src="https://software.insight-ye.com/icons/insight-file-renamer.png" width="26" /> | **Insight File Renamer** | `v3.0.0` | Batch file & folder renamer with EXIF/ID3 tags & in-file Word (`.docx`) replace | [Product Page](https://software.insight-ye.com/software/insight-file-renamer) · [Repo](https://github.com/alarifi/Insight-File-Renamer) |
 | <img src="https://software.insight-ye.com/icons/insight-recovery-key.png" width="26" /> | **Insight Recovery Key** | `v1.4.0` | Fast, read-only Windows key, license & hardware ID recovery | [Product Page](https://software.insight-ye.com/software/insight-recovery-key) · [Repo](https://github.com/alarifi/Insight-Recovery-Key) |
 | <img src="https://software.insight-ye.com/icons/insight-file-compress-pro.png" width="26" /> | **Insight File Compress Pro** | `v1.0.0` | High-ratio archiving (7Z/ZIP/TAR) & media compression suite | [Product Page](https://software.insight-ye.com/software/insight-file-compress-pro) · [Repo](https://github.com/alarifi/Insight-File-Compress-pro) |
